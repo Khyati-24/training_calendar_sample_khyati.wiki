@@ -32,4 +32,15 @@ This is an optional training program, to be conducted by Khyati Tuli who holds a
 
 For further queries, please contact [dew.katy@gmail.com](mailto:dew.katy@gmail.com)
 
+<div align="left">
+
+      <a href=" https://www.youtube.com/watch?v=tlNK3eJvsz0 ">
+
+         <img src="https://img.youtube.com/vi/tlNK3eJvsz0/0.jpg" style="width:100%;">
+
+      </a>
+
+</div>
+
+
 _Happy Learning!_
