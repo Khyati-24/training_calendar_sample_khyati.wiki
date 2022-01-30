@@ -20,4 +20,6 @@ This is an optional training program, to be conducted by Khyati Tuli who holds a
 * Every workshop requires minimum 5 number of participation. For successful completion, we look forward to maximum nominations.
 * Any changes in the schedule of the workshops will be informed with prior notice.
 
+For further queries, please contact [dew.katy@gmail.com](mailto:dew.katy@gmail.com)
+
 _Happy Learning!_
