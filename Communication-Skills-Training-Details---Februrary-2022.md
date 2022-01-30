@@ -5,7 +5,6 @@ Online zoom meeting (Details will be conveyed through email after successful reg
 
 ###  Communication Skills Training Calendar: February, 2022
 
-
 |Training Topic|Date|Time
 ---|---|---
 Introduction to Communication Skills	|3rd February|	10:00AM – 1:00PM
