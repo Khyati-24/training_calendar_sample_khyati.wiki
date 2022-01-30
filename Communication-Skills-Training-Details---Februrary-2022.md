@@ -1,5 +1,15 @@
+# L&D Announcement
+
 Understanding the requirement from the Customer Service Team to enhance communication skills of the team members, we are pleased to announce our instructor-led **Communication Skills Training Calendar of February, 2022**, as a part of our continuous learning and development journey to keep our inter-personal skills updated as well as help us in effective communication, collaboration, and customer problem solving skills.
 ![This is a customer service image](https://github.com/Khyati-24/training_calendar_sample_khyati/blob/main/customer-service-examples-feature-image2.png)
+
+
+## Table of Content
+1. [Venue](#Venue)
+2. [Training Calendar](#Communication-Skills-Training-Calendar:-February,-2022) 
+3. [Important Details](#Important-Details)
+4. [Points to note](#Points-to-note)
+
 ###  Venue
 Online zoom meeting (Details will be conveyed through email after successful registration)
 
